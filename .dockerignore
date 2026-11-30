@@ -1,0 +1,6 @@
+.venv
+data
+data_check
+models/backbones
+**/__pycache__
+.git

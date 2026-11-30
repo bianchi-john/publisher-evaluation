@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "family": "mistral-small-24b",
+  "fold": 1,
+  "held_out_fold": 1,
+  "output": "score_0_100",
+  "source": "Code/Pipeline (attempt 20), step 7, regression",
+  "kind": "embedding_head",
+  "backbone": {
+    "repo": "mistralai/Mistral-Small-24B-Base-2501",
+    "dtype": "float16",
+    "quantization": {
+      "load_in_4bit": true,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_compute_dtype": "float16",
+      "bnb_4bit_use_double_quant": true
+    },
+    "pooling": "mean_hidden_state",
+    "layer": 27,
+    "padding_side": "right",
+    "prompt": "{text}",
+    "max_tokens": 4096
+  },
+  "gpu_gb": 18,
+  "ridge_alpha": 100000.0,
+  "files": {
+    "head.npz": "f4d68f9c0cb076d538920dc777d3710e8f715650be243a15a91ebd795ed6640c"
+  }
+}

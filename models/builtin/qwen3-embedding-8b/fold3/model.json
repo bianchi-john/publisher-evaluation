@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "family": "qwen3-embedding-8b",
+  "fold": 3,
+  "held_out_fold": 3,
+  "output": "score_0_100",
+  "source": "Code/Pipeline (attempt 20), step 7, regression",
+  "kind": "embedding_head",
+  "backbone": {
+    "repo": "Qwen/Qwen3-Embedding-8B",
+    "dtype": "float16",
+    "pooling": "last_token_l2",
+    "padding_side": "left",
+    "prompt": "Instruct: Represent this news article to judge the reliability and journalistic standards of the outlet that published it\nQuery:{text}",
+    "max_tokens": 4160
+  },
+  "gpu_gb": 18,
+  "ridge_alpha": 100.0,
+  "files": {
+    "head.npz": "75667d610906cee553998e3d1165b918df90ff513beb8fa4f189d03faffddf82"
+  }
+}

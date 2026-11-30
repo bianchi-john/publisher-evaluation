@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publisher Evaluation</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='9' width='3' height='6' rx='1' fill='%23356fcf'/%3E%3Crect x='6' y='5' width='3' height='10' rx='1' fill='%23356fcf'/%3E%3Crect x='11' y='1' width='3' height='14' rx='1' fill='%23356fcf'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true"></span>Publisher Evaluation</div>
+  <nav id="nav">
+    <a href="#evaluate">Evaluate</a>
+    <a href="#publishers">Publishers</a>
+    <a href="#articles">Articles</a>
+    <a href="#models">Models</a>
+    <a href="#about">About</a>
+  </nav>
+  <div id="device" class="muted small"></div>
+</header>
+
+<main>
+  <!-- Evaluate -->
+  <section id="page-evaluate" class="page">
+    <h1>Evaluate an article</h1>
+    <p class="lead">The article is anonymized as in the paper, then every available model predicts the outlet's
+      reliability score (0–100) from its text. These are <strong>model predictions</strong>, not ratings.</p>
+    <div id="gliner-missing" class="notice" hidden>GLiNER is not installed, so articles cannot be anonymized yet: run
+      <code>publisher-evaluation setup</code> once, then restart the tool.</div>
+    <div class="card">
+      <div class="seg" role="tablist">
+        <button class="on" data-mode="url" role="tab">From a URL</button>
+        <button data-mode="text" role="tab">Paste the text</button>
+      </div>
+      <form id="eval-form" autocomplete="off">
+        <div data-for="url">
+          <label>Article URL<input name="url" type="url" placeholder="https://example.com/2026/11/some-article"></label>
+        </div>
+        <div data-for="text" hidden>
+          <div class="row2">
+            <label>Outlet domain<input name="domain" placeholder="example.com"></label>
+            <label>Title <span class="muted">(optional)</span><input name="title"></label>
+          </div>
+          <label>Text <span class="muted" id="wc">(100–1,500 words)</span><textarea name="text" rows="9"></textarea></label>
+        </div>
+        <fieldset class="model-choice">
+          <legend>Models to run</legend>
+          <div id="model-boxes" class="boxes"><span class="muted small">loading…</span></div>
+        </fieldset>
+        <div class="actions">
+          <label class="check"><input type="checkbox" name="keep_text"> keep the anonymized text in my local data</label>
+          <button class="primary" type="submit">Evaluate</button>
+        </div>
+      </form>
+    </div>
+    <div id="eval-progress" class="progress" hidden><span class="spinner"></span><span></span></div>
+    <div id="eval-error" class="error" hidden></div>
+    <div id="eval-result" hidden></div>
+  </section>
+
+  <!-- Publishers -->
+  <section id="page-publishers" class="page" hidden>
+    <h1>Publishers</h1>
+    <p class="lead">Outlet score of each model = mean of the scores of the outlet's articles (the paper's articles,
+      out of fold, and yours). Interval: 95% bootstrap of the mean.</p>
+    <div class="toolbar"><input id="pub-search" type="search" placeholder="Filter by domain"><span id="pub-count" class="muted"></span></div>
+    <div class="table-wrap"><table id="pub-table" class="data"></table></div>
+    <div id="pub-detail" class="card" hidden></div>
+  </section>
+
+  <!-- Articles -->
+  <section id="page-articles" class="page" hidden>
+    <h1>Articles</h1>
+    <p class="lead">Every stored article with the score of each model. The paper's articles are listed without text
+      (only their URL); yours are marked by origin.</p>
+    <div class="toolbar">
+      <input id="art-search" type="search" placeholder="Filter by domain or URL">
+      <select id="art-origin"><option value="">all origins</option><option>paper</option><option>url</option><option>user_text</option></select>
+      <a class="button" href="/api/export/articles.csv">Export CSV</a>
+    </div>
+    <div class="table-wrap"><table id="art-table" class="data"></table></div>
+    <div class="pager"><button id="art-prev">Previous</button><span id="art-page" class="muted"></span><button id="art-next">Next</button></div>
+  </section>
+
+  <!-- Models -->
+  <section id="page-models" class="page" hidden>
+    <h1>Models</h1>
+    <p class="lead">Everything found in <code>models/</code>. Built-in models are the paper's (one per fold); custom
+      models are ONNX regressors of the 0–100 score that passed every check.</p>
+    <div class="toolbar">
+      <button id="rescan">Scan again</button>
+      <label class="button" id="import-label">Import a custom model (ZIP)<input id="import" type="file" accept=".zip" hidden></label>
+      <span id="import-msg" class="muted"></span>
+    </div>
+    <div id="model-list"></div>
+  </section>
+
+  <!-- About -->
+  <section id="page-about" class="page" hidden>
+    <h1>About</h1>
+    <div class="card prose">
+      <p>This tool reproduces, article by article, the method of the paper <em>Predicting the reliability of unseen news
+        outlets from the text of their articles</em>. A regression model reads one anonymized article and predicts the
+        reliability score (0–100) of the outlet that published it; the outlet's score is the mean over its articles.</p>
+      <h3>What a score is</h3>
+      <p>A prediction from the writing of the articles only: no links, no site structure, no outlet name (the text is
+        anonymized). It is <strong>not</strong> a rating, not a fact-check of the article, and not a NewsGuard score.
+        The NewsGuard scores used to train the models are licensed: they are never shipped, stored or shown here.</p>
+      <h3>How good it is</h3>
+      <p>On 226 political outlets never seen in training, the best model (Mistral-Small-24B + ridge) ranks outlets with
+        Spearman 0.74 against the reference scores and is within 20 points for about two outlets in three. One article
+        is a weak signal; the outlet mean over many articles is much more reliable.</p>
+      <h3>Leakage guard</h3>
+      <p>Each built-in model has five versions, one per fold of outlets. For an outlet of the paper only the version that
+        never saw it is used; for a new outlet the score is the mean of the five.</p>
+      <h3>Limits</h3>
+      <p>English, political news, 100–1,500 words, articles from 2025 on. Outside this range the tool refuses rather
+        than extrapolates.</p>
+    </div>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

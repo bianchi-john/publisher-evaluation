@@ -1,0 +1,122 @@
+{
+  "tfidf/fold1": {
+    "articles": 4607,
+    "max_abs_diff": 1.4210854715202004e-14,
+    "mean_abs_diff": 5.629435609994282e-16,
+    "seconds": 5.9
+  },
+  "tfidf/fold2": {
+    "articles": 4781,
+    "max_abs_diff": 1.4210854715202004e-14,
+    "mean_abs_diff": 7.100225727031748e-16,
+    "seconds": 4.8
+  },
+  "tfidf/fold3": {
+    "articles": 5159,
+    "max_abs_diff": 1.4210854715202004e-14,
+    "mean_abs_diff": 7.454569795118322e-16,
+    "seconds": 5.5
+  },
+  "tfidf/fold4": {
+    "articles": 5496,
+    "max_abs_diff": 1.4210854715202004e-14,
+    "mean_abs_diff": 9.051872950046082e-16,
+    "seconds": 6.1
+  },
+  "tfidf/fold5": {
+    "articles": 5481,
+    "max_abs_diff": 1.4210854715202004e-14,
+    "mean_abs_diff": 8.180931858887215e-16,
+    "seconds": 5.9
+  },
+  "qwen3-embedding-8b/fold1": {
+    "articles": 4607,
+    "max_abs_diff": 9.37450209832491e-05,
+    "mean_abs_diff": 1.4593852735672648e-05,
+    "seconds": 0.5
+  },
+  "qwen3-embedding-8b/fold2": {
+    "articles": 4781,
+    "max_abs_diff": 2.2967772174808943e-05,
+    "mean_abs_diff": 3.8356020705020435e-06,
+    "seconds": 0.5
+  },
+  "qwen3-embedding-8b/fold3": {
+    "articles": 5159,
+    "max_abs_diff": 8.226085271445527e-05,
+    "mean_abs_diff": 1.429157269911496e-05,
+    "seconds": 0.5
+  },
+  "qwen3-embedding-8b/fold4": {
+    "articles": 5496,
+    "max_abs_diff": 8.29114514289131e-05,
+    "mean_abs_diff": 1.4355333826531416e-05,
+    "seconds": 0.5
+  },
+  "qwen3-embedding-8b/fold5": {
+    "articles": 5481,
+    "max_abs_diff": 4.87901590915385e-05,
+    "mean_abs_diff": 8.29245771827165e-06,
+    "seconds": 0.5
+  },
+  "mistral-small-24b/fold1": {
+    "articles": 4607,
+    "max_abs_diff": 1.1933277377806917e-05,
+    "mean_abs_diff": 2.5420024310365787e-06,
+    "seconds": 1.7
+  },
+  "mistral-small-24b/fold2": {
+    "articles": 4781,
+    "max_abs_diff": 1.3170495762437895e-05,
+    "mean_abs_diff": 2.4606754525285315e-06,
+    "seconds": 0.8
+  },
+  "mistral-small-24b/fold3": {
+    "articles": 5159,
+    "max_abs_diff": 1.4792409913866322e-05,
+    "mean_abs_diff": 2.4965481625047026e-06,
+    "seconds": 0.8
+  },
+  "mistral-small-24b/fold4": {
+    "articles": 5496,
+    "max_abs_diff": 1.9913795085813035e-05,
+    "mean_abs_diff": 3.5052664183687262e-06,
+    "seconds": 0.8
+  },
+  "mistral-small-24b/fold5": {
+    "articles": 5481,
+    "max_abs_diff": 4.843551224098519e-05,
+    "mean_abs_diff": 7.060768793682413e-06,
+    "seconds": 0.8
+  },
+  "modernbert/fold1": {
+    "articles": 300,
+    "max_abs_diff": 0.2631994775390609,
+    "mean_abs_diff": 0.048322643672282325,
+    "seconds": 271.1
+  },
+  "modernbert/fold2": {
+    "articles": 300,
+    "max_abs_diff": 0.29735515185547,
+    "mean_abs_diff": 0.05344329552813484,
+    "seconds": 258.5
+  },
+  "modernbert/fold3": {
+    "articles": 300,
+    "max_abs_diff": 0.7272605249023485,
+    "mean_abs_diff": 0.05437884517517072,
+    "seconds": 234.2
+  },
+  "modernbert/fold4": {
+    "articles": 300,
+    "max_abs_diff": 0.9704214624023422,
+    "mean_abs_diff": 0.06275254731567376,
+    "seconds": 248.7
+  },
+  "modernbert/fold5": {
+    "articles": 300,
+    "max_abs_diff": 0.2929967028808562,
+    "mean_abs_diff": 0.05704022365030916,
+    "seconds": 253.4
+  }
+}

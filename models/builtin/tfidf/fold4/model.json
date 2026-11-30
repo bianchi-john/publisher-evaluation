@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "family": "tfidf",
+  "fold": 4,
+  "held_out_fold": 4,
+  "output": "score_0_100",
+  "source": "Code/Pipeline (attempt 20), step 7, regression",
+  "kind": "linear_tfidf",
+  "parameters": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 5,
+    "max_df": 0.9,
+    "sublinear_tf": true,
+    "strip_accents": "unicode",
+    "lowercase": true,
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "max_features": 100000,
+    "norm": "l2",
+    "use_idf": true,
+    "smooth_idf": true,
+    "analyzer": "word"
+  },
+  "ridge_alpha": 0.03,
+  "files": {
+    "arrays.npz": "2a54aa3c102a1a469a26b78bf053dd82779204f57158e6c7f9a2f0d02a057f69",
+    "vocabulary.json.gz": "6ef150a2af046f4cae0d321aea397c8dfba579e501f1c6cf5a9b2546bf287ca6"
+  }
+}

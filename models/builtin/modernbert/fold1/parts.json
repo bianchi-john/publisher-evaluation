@@ -1,0 +1,36 @@
+{
+  "file": "model.onnx",
+  "sha256": "959d361dbb662f91439e2073f82e4ac49e0ab38032af7e0ec88fe94cd6bcbaef",
+  "parts": [
+    {
+      "file": "model.onnx.part000",
+      "sha256": "95551e60caf1661f5466db86ca8fddc525a8faab55ca7c10f8ec9749b2cac34a",
+      "bytes": 52428800
+    },
+    {
+      "file": "model.onnx.part001",
+      "sha256": "ba7acd06ccd3e1485ccedee5fd0a5b4bd3e0bc051c2e72367219ab446ae4c154",
+      "bytes": 52428800
+    },
+    {
+      "file": "model.onnx.part002",
+      "sha256": "5cc39797cbe782f49bccdd6556a900ae3749d96795a5c391e66059d76b4eecaf",
+      "bytes": 52428800
+    },
+    {
+      "file": "model.onnx.part003",
+      "sha256": "952516f80b2208c1d8707f85443e3ebeed8954d0140cbba764fb52d52389c849",
+      "bytes": 52428800
+    },
+    {
+      "file": "model.onnx.part004",
+      "sha256": "0dbfe751753c96c84cc2dd58048c3108bb9476957e7654a285c785180724ed30",
+      "bytes": 52428800
+    },
+    {
+      "file": "model.onnx.part005",
+      "sha256": "695a06f0d059be6b9f897696b70327451590ceb8b39b447f65baf32c792c14c6",
+      "bytes": 37760321
+    }
+  ]
+}

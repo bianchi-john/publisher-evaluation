@@ -1,0 +1,15 @@
+{
+  "articles": 40,
+  "differences": [],
+  "anonymization_identical": 40,
+  "tfidf": {
+    "max_abs_diff": 4.942353796622001e-05,
+    "mean_abs_diff": 2.1649807232293483e-05,
+    "max_abs_diff_identical_text": 4.942353796622001e-05
+  },
+  "modernbert": {
+    "max_abs_diff": 0.14768356933593907,
+    "mean_abs_diff": 0.05019899383544892,
+    "max_abs_diff_identical_text": 0.14768356933593907
+  }
+}

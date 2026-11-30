@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "family": "modernbert",
+  "fold": 1,
+  "held_out_fold": 1,
+  "output": "score_0_100",
+  "source": "Code/Pipeline (attempt 20), step 7, regression",
+  "kind": "onnx_tokens",
+  "max_tokens": 4096,
+  "normalization": "none",
+  "assembled": {
+    "model.onnx": "959d361dbb662f91439e2073f82e4ac49e0ab38032af7e0ec88fe94cd6bcbaef"
+  },
+  "note": "exported from the fine-tuned checkpoint, weights in float16 (the paper ran it in fp16 on GPU)",
+  "files": {
+    "model.onnx.part000": "95551e60caf1661f5466db86ca8fddc525a8faab55ca7c10f8ec9749b2cac34a",
+    "model.onnx.part001": "ba7acd06ccd3e1485ccedee5fd0a5b4bd3e0bc051c2e72367219ab446ae4c154",
+    "model.onnx.part002": "5cc39797cbe782f49bccdd6556a900ae3749d96795a5c391e66059d76b4eecaf",
+    "model.onnx.part003": "952516f80b2208c1d8707f85443e3ebeed8954d0140cbba764fb52d52389c849",
+    "model.onnx.part004": "0dbfe751753c96c84cc2dd58048c3108bb9476957e7654a285c785180724ed30",
+    "model.onnx.part005": "695a06f0d059be6b9f897696b70327451590ceb8b39b447f65baf32c792c14c6",
+    "parts.json": "04d76b7e13acf936d10282e4491351a05c825295b801d727367065192fa0bc3f",
+    "tokenizer.json": "0fc88ec706f80b2eb15174d04fa7377948ca3f07065985deec1e28d3fb1cda9d"
+  }
+}

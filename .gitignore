@@ -1,0 +1,15 @@
+# environment
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+
+# local state of a running tool (user evaluations, logs)
+data/
+data_check/
+
+# downloaded backbones (Hugging Face) and files rebuilt from their parts
+models/backbones/
+models/builtin/**/model.onnx
+models/custom/*/
+!models/custom/README.md
