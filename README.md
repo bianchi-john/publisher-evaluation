@@ -71,6 +71,12 @@ Any **regressor of the 0–100 score** in ONNX format can be added in `models/cu
 the Models page. It is used only after strict checks (graph, signature, and a probe run on synthetic articles). See
 [models/custom/README.md](models/custom/README.md).
 
+## The pipeline of the paper
+
+`pipeline/` holds the code that built the dataset, trained these models and computed every number of the paper (one
+notebook per step, without outputs). The NewsGuard scores and the articles are not included: to run it you need your own
+NewsGuard export and your own scraping. See [pipeline/README.md](pipeline/README.md).
+
 ## What is stored
 
 - `dataset/` (released, read-only): `predictions.csv` (article id, URL, outlet, fold, the out-of-fold score of each
