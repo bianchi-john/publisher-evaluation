@@ -1,8 +1,8 @@
 # Publisher Evaluation
 
 A local research tool that estimates the **reliability score (0–100) of a news outlet from the text of its
-articles**, with the models of the paper *Traces of Reliability: What the Anonymized Articles of Unseen News Publishers
-Reveal about Their Rating, and How Leakage Inflates It* (journal version, in preparation).
+articles**, with the models of the paper *Traces of Reliability: Rating Unseen News Outlets from Their Anonymized Articles* (journal version, in
+preparation).
 
 Give it an article (a URL, or pasted text with the outlet's domain): the tool extracts the text, **anonymizes** it as in
 the paper (links, e-mails, the outlet's own name, and every outlet and journalist found by GLiNER become placeholders),

@@ -4,12 +4,12 @@ type: software
 title: "Publisher Evaluation: the models and the tool of the paper Traces of Reliability"
 abstract: >-
   A local research tool that estimates the reliability score (0-100) of a news outlet from the anonymized text of its
-  articles, with the four models of the paper "Traces of Reliability: What the Anonymized Articles of Unseen News
-  Publishers Reveal about Their Rating, and How Leakage Inflates It" (TF-IDF, Qwen3-Embedding-8B, Mistral-Small-24B
+  articles, with the four models of the paper "Traces of Reliability: Rating Unseen News Outlets from Their Anonymized
+  Articles" (TF-IDF, Qwen3-Embedding-8B, Mistral-Small-24B
   and ModernBERT, each in its five fold versions), and the out-of-fold predictions of the paper for 25,524 articles of
   226 outlets. Code and models: Apache-2.0; released predictions and split: CC BY 4.0. No NewsGuard score is included.
-version: 0.1.0
-date-released: 2026-11-30
+version: 0.1.1
+date-released: 2026-12-03
 license: Apache-2.0
 repository-code: "https://github.com/bianchi-john/publisher-evaluation"
 keywords:
