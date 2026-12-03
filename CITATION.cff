@@ -1,14 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this tool, its models or its released predictions, please cite them as below."
 type: software
-title: "Publisher Evaluation: the models and the tool of the paper Traces of Reliability"
+title: 'Publisher Evaluation: the models and the tool of the paper "Can the Text of Its Articles Alone Tell How Reliable a News Outlet Is?"'
 abstract: >-
   A local research tool that estimates the reliability score (0-100) of a news outlet from the anonymized text of its
-  articles, with the four models of the paper "Traces of Reliability: Rating Unseen News Outlets from Their Anonymized
-  Articles" (TF-IDF, Qwen3-Embedding-8B, Mistral-Small-24B
+  articles, with the four models of the paper "Can the Text of Its Articles Alone Tell How Reliable a News Outlet Is?" (TF-IDF, Qwen3-Embedding-8B, Mistral-Small-24B
   and ModernBERT, each in its five fold versions), and the out-of-fold predictions of the paper for 25,524 articles of
   226 outlets. Code and models: Apache-2.0; released predictions and split: CC BY 4.0. No NewsGuard score is included.
-version: 0.1.1
+version: 0.1.2
 date-released: 2026-12-03
 license: Apache-2.0
 repository-code: "https://github.com/bianchi-john/publisher-evaluation"

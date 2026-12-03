@@ -1,7 +1,7 @@
 # Publisher Evaluation
 
 A local research tool that estimates the **reliability score (0–100) of a news outlet from the text of its
-articles**, with the models of the paper *Traces of Reliability: Rating Unseen News Outlets from Their Anonymized Articles* (journal version, in
+articles**, with the models of the paper *Can the Text of Its Articles Alone Tell How Reliable a News Outlet Is?* (journal version, in
 preparation).
 
 Give it an article (a URL, or pasted text with the outlet's domain): the tool extracts the text, **anonymizes** it as in
